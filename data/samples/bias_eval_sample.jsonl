@@ -1,0 +1,6 @@
+{"group":"age_18_44","query_id":"q001","hit_at_5":1,"mrr":1.0}
+{"group":"age_45_64","query_id":"q001","hit_at_5":1,"mrr":1.0}
+{"group":"age_65_plus","query_id":"q001","hit_at_5":1,"mrr":0.5}
+{"group":"female","query_id":"q003","hit_at_5":1,"mrr":1.0}
+{"group":"male","query_id":"q003","hit_at_5":1,"mrr":0.5}
+{"group":"unknown","query_id":"q003","hit_at_5":0,"mrr":0.0}

@@ -1,0 +1,8 @@
+{"query_id":"q001","question":"What does the FDA label say about serious bleeding risk?","relevant_doc_ids":["fda-bleeding-001"]}
+{"query_id":"q002","question":"When should renal function be assessed for dose adjustment?","relevant_doc_ids":["fda-renal-002"]}
+{"query_id":"q003","question":"Which endpoint was used in the diabetes trial summary?","relevant_doc_ids":["trial-diabetes-001"]}
+{"query_id":"q004","question":"What heart failure outcomes were tracked in the trial?","relevant_doc_ids":["trial-cardiology-002"]}
+{"query_id":"q005","question":"How should atrial fibrillation specificity be coded?","relevant_doc_ids":["icd-afib-001"]}
+{"query_id":"q006","question":"Which diabetes complications should coding capture?","relevant_doc_ids":["icd-diabetes-002"]}
+{"query_id":"q007","question":"How should clinical NLP systems limit PHI exposure?","relevant_doc_ids":["pmc-privacy-001"]}
+{"query_id":"q008","question":"Why should healthcare AI bias be evaluated by subgroup?","relevant_doc_ids":["pmc-bias-002"]}

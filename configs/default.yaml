@@ -1,0 +1,30 @@
+embedding:
+  provider: local
+  openai_model: text-embedding-3-large
+  local_dimensions: 384
+
+retrieval:
+  top_k: 5
+  chunk_size: 900
+  chunk_overlap: 120
+  min_citation_count: 1
+
+guardrails:
+  pii_masking: true
+  require_citations: true
+  hallucination_threshold: 0.35
+  allowed_output_fields:
+    - answer
+    - citations
+    - retrieved_context
+    - guardrail_report
+
+pgvector:
+  table_name: healthcare_documents
+  dimensions: 384
+
+evaluation:
+  target_hit_at_5: 0.83
+  target_mrr: 0.78
+  target_p95_latency_ms: 500
+  target_pii_leakage_rate: 0.0

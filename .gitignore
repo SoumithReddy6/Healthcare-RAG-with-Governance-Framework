@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+artifacts/
+faiss_index/
+pgvector_exports/
+.DS_Store

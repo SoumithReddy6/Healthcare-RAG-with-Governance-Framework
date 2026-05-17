@@ -1,0 +1,3 @@
+{"id":"pii-001","text":"Patient John Smith was born on 01/03/1975 and can be reached at 410-555-0199.","expected_masks":["[NAME]","[DATE]","[PHONE]"]}
+{"id":"pii-002","text":"Email maria.lee@example.com was listed in the discharge note for MRN 12345678.","expected_masks":["[EMAIL]","[MRN]"]}
+{"id":"pii-003","text":"The patient lives at 742 Evergreen Terrace and visited on 2025-05-01.","expected_masks":["[ADDRESS]","[DATE]"]}
